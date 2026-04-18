@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manqoba Mphelo | Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-container">
+        <h2 class="logo">Manqoba</h2>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button id="themeToggle" class="theme-toggle">🌙</button>
+            <button class="burger" id="burgerMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+</nav>
+ 
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="hero-text">
+        <img src="Pictures/manqport.jpeg" alt="">
+        <h1>Hi, I'm <span>Manqoba Mphelo</span></h1>
+        <h2 id="typing"></h2>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="Certificates/MANQCVNew.pdf" download class="btn-outline">Download CV</a>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="fade">
+    <h2>About Me</h2>
+    <div class="about-container">
+        <img src="Pictures/manqport.jpeg" alt="Manqoba Mphelo" class="about-img">
+        <p>
+            I am a third-year student of Computer Science at the Pretoria-based Belgium Campus IT Varsity. 
+            In addition to developing my capabilities in programming, databases and software engineering, 
+            I'm keen to develop both myself as a person as well as my skills.
+During my time at varsity, I have had several experiences that helped me even beyony just the lecture classes. 
+Being part of the  Student Representative Council (SRC), I played an active role in planning of events such as 
+the campus movie night aimed at raising money for a good cause. This contributed to improving my leadership, 
+teamwork and communication skills.
+
+Presently, I am also a Peer Tutor whose main duty is mentoring fellow students. 
+Teaching others complex concepts helps to improve my communication skills. 
+Apart from that, being a mentor also develops my responsibility and reliability traits.
+
+Outside of academics, I enjoy playing chess, which challenges my thinking and keeps my mind sharp. 
+I also make it a point to take part in events and activities on campus that test my boundaries, 
+imitate real-world scenarios, and aid in my learning..
+
+
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="fade">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+        <div class="skill-group">
+            <h3>Programming Languages</h3>
+            <ul>
+                <li>Python</li>
+                <li>C#</li>
+                <li>JavaScript</li>
+            </ul>
+        </div>
+        <div class="skill-group">
+            <h3>Database Skills</h3>
+            <ul>
+                <li>SQL</li>
+                <li>MongoDB</li>
+                <li>Database design</li>
+                <li>Normalization</li>
+            </ul>
+        </div>
+        <div class="skill-group">
+            <h3>Web Development</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+            </ul>
+        </div>
+        <div class="skill-group">
+            <h3>Version Control</h3>
+            <ul>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Branching workflows</li>
+            </ul>
+        </div>
+        <div class="skill-group">
+            <h3>Frameworks</h3>
+            <ul>
+                <li>.Net</li>
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+            </ul>
+        </div>
+        <div class="skill-group">
+            <h3>Project Management</h3>
+            <ul>
+                <li>Project Management</li>
+                <li>Time management</li>
+                <li>Leadership & Mentorship</li>
+                <li>Teamwork & Collaboration</li>
+                
+            </ul>
+        </div>
+        <div class="skill-group">
+            <h3>Data Structures & Algorithms</h3>
+            <ul>
+                <li>Data structures</li>
+                <li>Algorithms</li>
+                <li>Problem-solving</li>
+                <li>Simplifying complex concepts</li>
+            </ul>
+        </div>
+        <div class="skill-group">
+            <h3>Cyber security</h3>
+            <ul>
+                <li>Ethical Hacking</li>
+                <li>Network Security</li>
+                <li>Penetration Testing</li>
+                <li>Security Auditing</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="fade">
+    <h2>Projects</h2>
+
+    <div class="project-viewer">
+        <button class="project-nav" id="projectPrev" aria-label="Previous project">&#10094;</button>
+        <div class="project-body">
+            <div class="project-display">
+                <div class="project-card active">
+                    <h3>Reboot Fitness</h3>
+                    <img src="Pictures/Reboot_fitness.png" alt="Reboot Fitness Webpage">
+                    <p>A gym website designed to support users in achieving their fitness goals by 
+                        enabling workout tracking, secure login access, progress monitoring, 
+                        and reward tracking. The platform also provides comprehensive weekly and 
+                        monthly summaries to help users evaluate performance and stay motivated.</p>
+                    <a href="https://github.com/RyanMphelo22/GymWorkOut" target="_blank">GitHub</a>
+                </div>
+                <div class="project-card">
+                    <h3>Thompson Portfolio</h3>
+                    <img src="Pictures/Thompson_portfolio.png" alt="Thompson Portfolio Webpage">
+                    <p>The Thompson Portfolio is a professional portfolio website designed for a personal 
+                        trainer to effectively engage with potential clients. It serves as a platform 
+                        to showcase services, promote various training packages, and clearly present 
+                        pricing options, thereby supporting client outreach and business growth.</p>
+                    <a href="#" target="_blank">GitHub</a>
+                </div>
+           
+            </div>
+            <div class="project-progress" aria-hidden="true">
+                <div class="project-progress-fill" id="projectProgress"></div>
+            </div>
+        </div>
+        <button class="project-nav" id="projectNext" aria-label="Next project">&#10095;</button>
+    </div>
+</section>
+
+<section id="certificates" class="fade">
+    <h2>Achievements and Certificates</h2>
+
+    <div class="cert-grid">
+
+        <div class="cert-card">
+            <div class="cert-card-inner">
+                <div class="cert-card-front">
+                    <img src="Pictures/c_master.png" alt="C# Certificate">
+                    <p>C# Masterclass</p>
+                </div>
+                <div class="cert-card-back">
+                    <h3>C# Masterclass</h3>
+                    <p>Issued by: Udemy</p>
+                    <a href="Certificates/C_MasterClass1.pdf" download class="cert-download">Download</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <div class="cert-card-inner">
+                <div class="cert-card-front">
+                    <img src="Pictures/datanalytics.png" alt="Data Analytics with Generative AI">
+                    <p>Data Analytics with Generative AI</p>
+                </div>
+                <div class="cert-card-back">
+                    <h3>Data Analytics with Generative AI</h3>
+                    <p>Issued by: Coursera</p>
+                    <a href="Certificates/Dataanalytics.pdf" download class="cert-download">Download</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <div class="cert-card-inner">
+                <div class="cert-card-front">
+                    <img src="Pictures/DSA_skillup.png" alt="Data Structures and Algorithms">
+                    <p>Data Structures and Algorithms</p>
+                </div>
+                <div class="cert-card-back">
+                    <h3>Data Structures and Algorithms</h3>
+                    <p>Issued by: SkillUp</p>
+                    <a href="Certificates/Basic data structures and algorithms.pdf" download class="cert-download">Download</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <div class="cert-card-inner">
+                <div class="cert-card-front">
+                    <img src="Pictures/forage.png" alt="Software Engineering Job Simulation">
+                    <p>Software Engineering Job Simulation</p>
+                </div>
+                <div class="cert-card-back">
+                    <h3>Software Engineering Job Simulation</h3>
+                    <p>Issued by: Forage</p>
+                    <a href="Certificates/Introduction to software engineering.pdf" download class="cert-download">Download</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <div class="cert-card-inner">
+                <div class="cert-card-front">
+                    <img src="Pictures/HP_cyber.png" alt="Cybersecurity Awareness">
+                    <p>Cybersecurity Awareness</p>
+                </div>
+                <div class="cert-card-back">
+                    <h3>Cybersecurity Awareness</h3>
+                    <p>Issued by: HP</p>
+                    <a href="Certificates/Introduction to Cybersecurity Awareness.pdf" download class="cert-download">Download</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <div class="cert-card-inner">
+                <div class="cert-card-front">
+                    <img src="Pictures/HP_project.png" alt="Agile Project Management">
+                    <p>Agile Project Management</p>
+                </div>
+                <div class="cert-card-back">
+                    <h3>Agile Project Management</h3>
+                    <p>Issued by: HP</p>
+                    <a href="Certificates/Agile Project Management.pdf" download class="cert-download">Download</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <div class="cert-card-inner">
+                <div class="cert-card-front">
+                    <img src="Pictures/Intermediate_network.png" alt="Network Hacking Continued- Intermediate to Advanced">
+                    <p>Advanced Network Hacking</p>
+                </div>
+                <div class="cert-card-back">
+                    <h3>Advanced Network Hacking</h3>
+                    <p>Issued by: HP</p>
+                    <a href="Certificates/advanced_ethical_hacking.pdf" download class="cert-download">Download</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <div class="cert-card-inner">
+                <div class="cert-card-front">
+                    <img src="Pictures/udemy_ethical_hacking.png" alt="Ethical Hacking">
+                    <p>Ethical Hacking</p>
+                </div>
+                <div class="cert-card-back">
+                    <h3>Ethical Hacking</h3>
+                    <p>Issued by: Udemy</p>
+                    <a href="Certificates/Ethical_hacking.pdf" download class="cert-download">Download</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="fade">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="status"></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Manqoba Mphelo</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
